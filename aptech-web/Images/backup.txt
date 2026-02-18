@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aptech Nigeria | IT Education</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">APTECH</div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="menu-toggle">&#9776;</div>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <span class="welcome-label">WELCOME TO APTECH NIGERIA</span>
+        <h1>Best IT-Education <br> And Pathway To Degree</h1>
+        <p>International standard training in Software, Networking & Digital Skills</p>
+        <a href="#courses" class="btn">Explore Courses</a>
+        <div class="play-icon">&#9658;</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BANNER / SLIDER SECTION ===== -->
+  <section class="banner-slider container">
+    <div class="banner">
+      <img src="Images/adsOne.jpg" alt="Banner 1">
+      <img src="Images/adsTwo.jpg" alt="Banner 2">
+      <img src="Images/adsThree.jpg" alt="Banner 3">
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="why-us container" id="why-us">
+    <h2>Why Choose Aptech</h2>
+    <div class="features">
+      <div class="feature">
+        <img src="Images/Course1.webp" alt="Global Presence">
+        <h3>Global Presence</h3>
+        <p>Over 30 years of IT education experience worldwide.</p>
+      </div>
+      <div class="feature">
+        <img src="Images/Course2.webp" alt="Industry-Relevant Curriculum">
+        <h3>Industry-Relevant Curriculum</h3>
+        <p>Training aligned with real-world industry standards.</p>
+      </div>
+      <div class="feature">
+        <img src="Images/" alt="Experienced Instructors">
+        <h3>Experienced Instructors</h3>
+        <p>Learn from certified professionals with hands-on experience.</p>
+      </div>
+      <div class="feature">
+        <img src="Images/Course3.webp" alt="Career-Focused Training">
+        <h3>Career-Focused Training</h3>
+        <p>Internships, placement support, and career guidance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COURSES ===== -->
+  <section class="courses container" id="courses">
+  <h2>Our Courses</h2>
+  <div class="course-grid">
+    <div class="course-card">
+      <img src="images/course-placeholder.png" alt="Advanced Diploma in Software Engineering">
+      <h3>Advanced Diploma in Software Engineering</h3>
+    </div>
+    <div class="course-card">
+      <img src="images/course-placeholder.png" alt="Advanced Diploma in Multimedia">
+      <h3>Advanced Diploma in Multimedia</h3>
+    </div>
+    <div class="course-card">
+      <img src="" alt="Aptech Certified Network Specialist">
+      <h3>Aptech Certified Network Specialist</h3>
+    </div>
+    <div class="course-card">
+      <img src="images/course-placeholder.png" alt="Aptech Multimedia Specialist Course">
+      <h3>Aptech Multimedia Specialist Course</h3>
+    </div>
+    <div class="course-card">
+      <img src="images/course-placeholder.png" alt="AI & Data Science">
+      <h3>AI & Data Science</h3>
+    </div>
+    <div class="course-card">
+      <img src="images/course-placeholder.png" alt="ACE-IT & Smart Pro">
+      <h3>ACE-IT & Smart Pro</h3>
+    </div>
+    <div class="course-card">
+      <img src="images/course-placeholder.png" alt="Certified Ethical Hacking">
+      <h3>Certified Ethical Hacking</h3>
+    </div>
+    <div class="course-card">
+      <img src="images/course-placeholder.png" alt="JAVA">
+      <h3>JAVA</h3>
+    </div>
+    <div class="course-card">
+      <img src="images/course-placeholder.png" alt="Animation Courses">
+      <h3>Animation Courses</h3>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ===== PARTNERS / CLIENTS ===== -->
+  <section class="partners container">
+    <img src="Images/Logos/iWay.png" alt="PepsiCo">
+    <img src="Images/Logos/Newswatch.png" alt="Insurance">
+    <img src="Images/Logos/Trust.png" alt="Vlisco">
+  </section>
+
+  <!-- ===== CONTACT FORM ===== -->
+  <section class="contact container" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <input type="text" placeholder="Phone Number" required />
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Aptech Nigeria. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
